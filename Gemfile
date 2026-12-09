@@ -6,7 +6,7 @@ source "https://rubygems.org"
 gemspec
 
 gem "irb"
-gem "lutaml-model", "~> 0.8.164"
+gem "lutaml", "~> 0.12.0"
 gem "rake", "~> 13.0"
 gem "rspec", "~> 3.0"
 
